@@ -100,6 +100,7 @@ export default function RootLayout({
       <body
         className={`${audiowide.variable} ${exo.variable} ${philosopher.variable} ${jakarta.variable} ${openSans.variable}`}
       >
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=circle" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

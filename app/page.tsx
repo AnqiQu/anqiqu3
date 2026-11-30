@@ -68,7 +68,7 @@ function Result({ value }: { value: string }) {
 export default function Home() {
   return (
     <div className="site-frame">
-      <Favicon href="/favicon.png" />
+      <Favicon href="/favicon.png?v=circle" />
       <Header />
       <main>
         <section className="hero" id="overview">

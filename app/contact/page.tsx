@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <div className="site-frame contact-page">
-      <Favicon href="/favicon.png" />
+      <Favicon href="/favicon.png?v=circle" />
       <Header />
       <main className="contact-main">
         <div className="container contact-inner">

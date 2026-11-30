@@ -36,7 +36,7 @@ export const viewport: Viewport = { themeColor: "#79cfff", colorScheme: "light" 
 export default function SandboxPage() {
   return (
     <>
-      <Favicon href="/sandbox-favicon.png" />
+      <Favicon href="/sandbox-favicon.png?v=circle" />
       <SandboxExperience />
     </>
   );
