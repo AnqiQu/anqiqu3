@@ -12,9 +12,9 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#000000",
     icons: [
       {
-        src: "/favicon.svg",
-        type: "image/svg+xml",
-        sizes: "any",
+        src: "/favicon.png",
+        type: "image/png",
+        sizes: "128x128",
       },
       {
         src: "/apple-touch-icon.png",

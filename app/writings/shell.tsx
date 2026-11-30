@@ -91,7 +91,7 @@ export function WritingsShell({
     <>
       <script dangerouslySetInnerHTML={{ __html: readingThemeScript }} />
       <div className="wr-root">
-        <Favicon href="/writing-favicon.svg" />
+        <Favicon href="/writing-favicon.png" />
         <aside className="wr-sidebar">
           <Link href="/sandbox" className="wr-back" aria-label="Back to the sandbox">
             <span className="wr-back-arrow" aria-hidden="true">
