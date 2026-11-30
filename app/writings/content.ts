@@ -112,8 +112,10 @@ function formatDate(raw?: string): { label?: string; sortKey: number } {
     const sortKey = Number(y) * 10000 + Number(mo) * 100 + Number(d);
     return { label: `${month} ${Number(d)}, ${y}`, sortKey };
   }
-  const dmy = /^(\d{1,2})\s+([A-Za-z]+),?\s+(\d{4})$/.exec(raw);
-  const mdy = /^([A-Za-z]+)\s+(\d{1,2}),?\s+(\d{4})$/.exec(raw);
+  // Keep update notes in the displayed label, but sort by the original date.
+  const dateForSort = raw.replace(/\s+\(last updated:.*\)$/i, "");
+  const dmy = /^(\d{1,2})\s+([A-Za-z]+),?\s+(\d{4})$/.exec(dateForSort);
+  const mdy = /^([A-Za-z]+)\s+(\d{1,2}),?\s+(\d{4})$/.exec(dateForSort);
   if (dmy || mdy) {
     const [d, monthName, y] = dmy ? [dmy[1], dmy[2], dmy[3]] : [mdy![2], mdy![1], mdy![3]];
     const mo = monthIndex(monthName);
