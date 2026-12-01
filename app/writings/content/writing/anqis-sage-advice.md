@@ -2,10 +2,10 @@
 title: Anqi's Sage Advice
 subtitle: Work in progress, always
 date: 30 November 2026 (last updated: 30 November 2026)
-image: /writing-cards/surprise.jpg
+image: /writing-cards/surprise-card.jpg
 ---
 
-I think in general, I don't really believe in advice. Firstly, I think there are many mistakes that people need to make for themselves as part of character development / Life, and besides, it is actually quite fun discovering little hacks for yourself. Sometimes you should just play the video game without looking at the cheat codes. Secondly, it feels somewhat self-indulgent of me to presume that my advice would be of any real use to people out there.
+I think in general, I don't really believe in advice. Firstly, I think there are many mistakes that people need to make for themselves as part of character development / Life, and besides, it is actually quite fun discovering little hacks for yourself. Sometimes you should just play the game without looking at the cheat codes. Secondly, it feels somewhat self-indulgent of me to presume that my advice would be of any real use to people out there.
 
 I suppose these little pieces of advice are more of a window into my view of the world, and if, for whatever reason, you are curious about how I live, think, and operate, I think this is quite interesting to you.
 
